@@ -1,12 +1,10 @@
-## Hi there 👋
+# Attemor
 
-<!--
+**Presentation Design & Advisory**
 
-**Here are some ideas to get you started:**
+We help teams bring clarity to important ideas through thoughtful
+structure and precise presentation design.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+- **Solutions** — Expert support for complex presentation projects.
+- **Products** — Presentation templates designed for real business work.
+- **Presentation Partnership** — Ongoing support for recurring presentation needs.
